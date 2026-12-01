@@ -1,0 +1,52 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Klippo Poster Legal</title>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600&family=Inter:wght@400;600&display=swap">
+<style>
+/* Layout: single readable column, two documents with anchors (#terms, #privacy) */
+:root { --bg:#f7f5fb; --fg:#1d1830; --muted:#5e5875; --line:#ddd7ea; --accent:#d81f6f;
+  --display:"Space Grotesk",system-ui,sans-serif; --body:"Inter",system-ui,sans-serif; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#16121f; --fg:#ece8f6; --muted:#a59fba; --line:#2f2840; --accent:#ff4f99; color-scheme:dark } }
+:root[data-theme="dark"] { --bg:#16121f; --fg:#ece8f6; --muted:#a59fba; --line:#2f2840; --accent:#ff4f99; color-scheme:dark }
+body { background:var(--bg); color:var(--fg); font:16px/1.65 var(--body);
+  padding-left:max(16px, env(safe-area-inset-left, 0px)); padding-right:max(16px, env(safe-area-inset-right, 0px)); padding-block:40px 64px; }
+main { max-width:68ch; margin:0 auto; display:flex; flex-direction:column; gap:48px; }
+h1,h2 { font-family:var(--display); text-wrap:balance; margin:0; }
+h1 { font-size:2rem; } h2 { font-size:1.35rem; margin-top:8px; }
+nav { display:flex; gap:16px; flex-wrap:wrap; font-size:.95rem; }
+a { color:var(--accent); }
+a:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+section { border-top:1px solid var(--line); padding-top:24px; }
+.meta { color:var(--muted); font-size:.9rem; margin:4px 0 0; }
+ul { padding-left:1.2em; }
+</style>
+</head><body><main>
+  <header>
+    <h1>Klippo Poster</h1>
+    <p class="meta">Terms of Service and Privacy Policy · Last updated December 1, 2026</p>
+    <nav><a href="#terms">Terms of Service</a><a href="#privacy">Privacy Policy</a></nav>
+  </header>
+
+  <section id="terms">
+    <h2>Terms of Service</h2>
+    <p>Klippo Poster is a private tool used only by the owner of the Klippo channels to schedule and publish the owner's own short videos to the owner's own TikTok account. It is not offered to the public and no other users can sign up.</p>
+    <ul>
+      <li>The tool only posts videos that the account owner has prepared and approved, at times the owner chooses.</li>
+      <li>The account owner is responsible for the content published and for following TikTok's Terms of Service and Community Guidelines.</li>
+      <li>Access can be revoked at any time from TikTok settings (Security and permissions, then Apps), which stops all publishing.</li>
+      <li>The tool is provided as is, without warranties of any kind.</li>
+    </ul>
+  </section>
+
+  <section id="privacy">
+    <h2>Privacy Policy</h2>
+    <p>Klippo Poster connects to TikTok with the account owner's permission and uses only what it needs to publish videos.</p>
+    <ul>
+      <li><strong>Data used:</strong> basic profile information (display name, avatar, open ID) and the access tokens TikTok provides, used only to show which account is connected and to upload and publish videos.</li>
+      <li><strong>Storage:</strong> tokens and scheduled posts are stored on the owner's own computer, in a self-hosted scheduling tool. Nothing is sent to third parties.</li>
+      <li><strong>No selling or sharing:</strong> no data is sold, shared, or used for advertising.</li>
+      <li><strong>Deletion:</strong> revoking access in TikTok settings, or disconnecting the account in the tool, deletes the stored tokens.</li>
+    </ul>
+    <p>Questions: contact the Klippo channel owner through the Klippo TikTok or YouTube profile.</p>
+  </section>
+</main>
+</body></html>
